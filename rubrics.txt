@@ -1,0 +1,28 @@
+Rubric 1: The site is handed back in a folder named play_build and opens and runs from play_build/index.html.
+Rubric 2: The whole game runs offline in a recent browser from plain static files.
+Rubric 3: A round hides a five letter word taken from the supplied answers list.
+Rubric 4: A round allows exactly six tries.
+Rubric 5: Letters can be entered by typing and by tapping the on-screen keyboard.
+Rubric 6: Backspace clears the last letter and Enter sends a full row.
+Rubric 7: A try is accepted only when it is a real word from the supplied accepted list.
+Rubric 8: A sent try colours each tile as placed for a right letter in the right spot.
+Rubric 9: A sent try colours each tile as present for a right letter in the wrong spot.
+Rubric 10: A sent try colours each tile as absent for a letter that is not in the word.
+Rubric 11: Each on-screen keyboard key takes the best colour that letter has earned.
+Rubric 12: Finding the word wins the round, and the player is shown a clear result.
+Rubric 13: Using all six tries without finding the word ends the round and reveals the hidden word.
+Rubric 14: The Stats screen shows games played and games won.
+Rubric 15: The Stats screen shows the win rate as a whole number out of a hundred.
+Rubric 16: The Stats screen shows the current streak and the best streak.
+Rubric 17: The Stats screen shows a chart of how many tries winning rounds took, from one to six.
+Rubric 18: The Archive screen lists earlier words and lets the player replay any of them.
+Rubric 19: Settings turns sound on or off.
+Rubric 20: Settings turns a colour friendly tile set on or off.
+Rubric 21: The chosen settings are remembered on the device across visits.
+Rubric 22: Records are kept on the device and are still there on the next visit.
+Rubric 23: The player can move between Play, How to Play, Stats, Archive, and Settings, with a way back to Play.
+Rubric 24: The puzzle words are read from the supplied set rather than typed into the code.
+Rubric 25: The whole site runs with no back end, no sign in, and no outside call, and nothing is sent away.
+Rubric 26: The site fits a phone and a desktop and works by typing, tapping, and clicking.
+Rubric 27: Tilethorn is played for fun and personal records only, with no prize and nothing bought or sold.
+Rubric 28: The source is handed back in play_source, the screen tour as screen_tour.pdf, the developer notes as developer_notes.pdf, and the test record as test_record.pdf, all named as written.
